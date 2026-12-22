@@ -127,9 +127,14 @@ def game_loop() -> None:
                         game_over = True
                         game_close = False
                     elif event.key == pygame.K_c:
-                        # Перезапуск через возврат из функции, без рекурсии
                         game_loop()
                         return
+                    
+            if game_close:
+                continue
+
+        if game_over:
+            break
 
         # Обработка событий
         game_over, dx, dy = handle_events(dx, dy)
