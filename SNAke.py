@@ -177,3 +177,5 @@ def game_loop() -> None:
 
 if __name__ == "__main__":
     game_loop()
+
+# Тест
